@@ -5,13 +5,13 @@ import java.util.Arrays;
 
 public class mainApp {
     public static void main(String[] args) {
-        compareParts(1, 2, 3, 6, 3, 4);
-        arrayAddition();
-        comparisonOfHalves(1, 2, 21, 7, 8, 9);
-        addNumberToArr(3, new int[5]);
-        fillArray(4, new int[3]);
-        addElements(1, 2, 3, 10, 38, 40);
         printStrings(10, "What's up");
+        addElements(1, 2, 3, 10, 38, 40);
+        fillArray(4, new int[3]);
+        addNumberToArr(3, new int[5]);
+        comparisonOfHalves(1, 2, 21, 7, 8, 9);
+        arrayAddition();
+        compareParts(1, 2, 3, 6, 3, 4);
     }
 
     public static void compareParts(int... arr) {
