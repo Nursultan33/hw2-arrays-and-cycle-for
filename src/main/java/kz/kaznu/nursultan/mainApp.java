@@ -1,11 +1,11 @@
 package kz.kaznu.nursultan;
 
-import java.sql.SQLOutput;
+
 import java.util.Arrays;
 
 public class mainApp {
     public static void main(String[] args) {
-        compareParts(1, 2, 3, 6);
+        compareParts(1, 2, 3, 6, 3, 4);
 //        arrayAddition();
 //        comparisonOfHalves(1, 2, 21, 7, 8, 9);
 //        addNumberToArr(3, new int[5]);
