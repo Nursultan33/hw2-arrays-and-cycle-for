@@ -7,8 +7,8 @@ public class mainApp {
     public static void main(String[] args) {
         printStrings(10, "What's up");
         addElements(1, 2, 3, 10, 38, 40);
-        fillArray(4, new int[3]);
-        addNumberToArr(3, new int[5]);
+        fillArray(4, 1, 2, 3);
+        addNumberToArr(4, 1, 2, 3);
         comparisonOfHalves(1, 2, 21, 7, 8, 9);
         arrayAddition();
         compareParts(1, 2, 3, 6);
@@ -104,7 +104,7 @@ public class mainApp {
     }
 
 
-    public static void addNumberToArr(int a, int[] arr) {
+    public static void addNumberToArr(int a, int... arr) {
         for (int i = 0; i < arr.length; i++) {
             arr[i] += a;
         }
@@ -112,7 +112,7 @@ public class mainApp {
     }
 
 
-    public static void fillArray(int a, int[] arr) {
+    public static void fillArray(int a, int... arr) {
         for (int i = 0; i < arr.length; i++) {
             arr[i] = a;
         }
