@@ -85,45 +85,6 @@ public class mainApp {
     }
 
 
-        int numberOfArr = 3;
-        int maxArr = arr1.length;
-        int minArr = 1;
-        if (maxArr < arr2.length) {
-            maxArr = arr2.length;
-        } else if (maxArr < arr3.length) {
-            maxArr = arr3.length;
-        } else {
-            maxArr = arr1.length;
-        }
-        if (arr1.length < arr2.length) {
-            minArr = arr1.length;
-        } else if (arr2.length < arr1.length) {
-            minArr = arr2.length;
-        } else if (arr1.length < arr3.length) {
-            minArr = arr1.length;
-        } else if (arr3.length < arr1.length) {
-            minArr = arr3.length;
-        } else if (arr2.length < arr3.length) {
-            minArr = arr2.length;
-        } else if (arr3.length < arr2.length) {
-            minArr = arr3.length;
-        } else {
-            minArr = arr3.length;
-        }
-        int[] arr6 = new int[maxArr];
-        int[] arr5 = new int[maxArr];
-        int[] arr4 = new int[maxArr];
-        for (int i = 0; i <= minArr; i++) {
-            arr4[i] = arr1[i] += arr2[i];
-        }
-        if (arr1.length < arr2.length) {
-            arr5[i] = arr2[i] += arr4[i];
-        }
-        }
-        System.out.println(Arrays.toString(arr4));
-    }
-
-
     public static void comparisonOfHalves(int... arr) {
         int sum = 0;
         for (int i = 0; i < arr.length / 2; i++) {
