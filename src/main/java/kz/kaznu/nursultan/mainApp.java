@@ -11,7 +11,7 @@ public class mainApp {
         addNumberToArr(3, new int[5]);
         comparisonOfHalves(1, 2, 21, 7, 8, 9);
         arrayAddition();
-        compareParts(1, 2, 3, 6, 3, 4);
+        compareParts(1, 2, 3, 6);
     }
 
     public static void compareParts(int... arr) {
@@ -41,7 +41,7 @@ public class mainApp {
         }
             System.out.print("]");
             if (!found) {
-                System.out.println("Нет равного разбиения" + Arrays.toString(arr));
+                System.out.println(" Нет равного разбиения: " + Arrays.toString(arr));
             }
     }
 
